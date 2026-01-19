@@ -1,0 +1,7 @@
+requests
+beautifulsoup4
+pip freeze | grep -v "^#|^\s*$" > package_list.txt
+cat package_list.txt
+python 
+
+# No external dependencies
